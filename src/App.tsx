@@ -1,7 +1,7 @@
 export function App() {
   return (
     <>
-      <p>Iniciando o projeto</p>
+      <p className="p-4 text-brand-500">Iniciando o projeto</p>
     </>
   )
 }
